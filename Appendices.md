@@ -70,7 +70,7 @@ I also did my best this year to get a high level.
 
 # Appendix C — Metric generation pipeline
 
-The following code illustrates the computational pipeline used to generate the candidate automated CAF measures. Original learner texts and their minimally corrected counterparts were stored using corresponding text identifiers. Accuracy measures were calculated from the relationship between each original and corrected text, while perplexity was calculated separately for both versions. ΔPPL was then calculated as the difference between original-text and corrected-text perplexity. Syntactic complexity was calculated from the original learner texts using the standard L2 Syntactic Complexity Analyzer (L2SCA) implementation.
+This script provides the implementation for calculating the multi-dimensional metric profile used in this study. It utilizes the ERRANT framework for linguistic edit classification and $F_{0.5}$ alignment, and the Transformers library for Perplexity (PPL) calculation.
 
 ```python
 import pandas as pd
